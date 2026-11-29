@@ -19,7 +19,7 @@ const QUESTIONS = [
   },
   {
     q: "What counts as a user?",
-    a: "Each staff member who can sign in. Standard includes 10, Professional 50 and Enterprise has no limit. Deactivated accounts don't count.",
+    a: "Each staff member who can sign in. Standard includes 10, Professional 40 and Enterprise has no limit. Deactivated accounts don't count.",
   },
   {
     q: "Who owns the data?",
