@@ -43,7 +43,7 @@ export const PLANS: Plan[] = [
     summary: "For hospitals that bill HMOs and run a full staff.",
     monthly: 300_000,
     annual: 3_300_000,
-    maxUsers: 50,
+    maxUsers: 40,
     intro: "Everything in Standard, plus",
     features: [
       "HMO management and claims",
